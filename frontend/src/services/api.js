@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL:"https://taskforge-pro-production.up.railway.app/"
+  baseURL:"https://taskforge-pro-production.up.railway.app/api"
 });
 
 
